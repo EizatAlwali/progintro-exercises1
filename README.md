@@ -6,6 +6,6 @@ Useful links:
 - [Is it Christmas?](https://isitchristmas.com)
 
 ## Formatting Examples:
-1. *Italic* text.
-2. **Bold** Text.
+1. *Italic* emphasis.
+2. **Bold** emphasis.
 
